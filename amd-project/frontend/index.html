@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welfare Access Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for UI elements -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- SCREEN 1: Language Selection -->
+    <main id="language-screen" class="screen active">
+        <div class="glass-card lang-card">
+            <div class="icon-wrapper">
+                <i class="ph ph-translate"></i>
+            </div>
+            <h1>Welcome / நல்வரவு</h1>
+            <p>Please select your preferred language.<br>தயவுசெய்து உங்கள் விருப்ப மொழியைத் தேர்ந்தெடுக்கவும்.</p>
+            <div class="button-group">
+                <button class="btn primary" onclick="selectLanguage('en')">English</button>
+                <button class="btn primary" onclick="selectLanguage('ta')">தமிழ் (Tamil)</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- SCREEN 2: Chat Interface -->
+    <main id="chat-screen" class="screen">
+        <div class="chat-container glass-card">
+            <header class="chat-header">
+                <div>
+                    <h2 id="header-title">Government Welfare Assistant</h2>
+                    <p id="header-subtitle" class="subtitle">Ask about schemes and eligibility</p>
+                </div>
+                <button class="icon-btn" onclick="resetApp()" title="Change Language">
+                    <i class="ph ph-translate"></i>
+                </button>
+            </header>
+            
+            <div class="chat-history" id="chat-history">
+                <!-- Chat messages will be dynamically added here -->
+            </div>
+            
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Type your message here..." onkeypress="handleKeyPress(event)">
+                    <button class="send-btn" onclick="sendMessage()">
+                        <i class="ph-fill ph-paper-plane-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Template for Scheme Result Card (used by JS) -->
+    <template id="scheme-card-template">
+        <div class="scheme-card">
+            <div class="scheme-header">
+                <i class="ph-fill ph-info"></i>
+                <span class="scheme-category"></span>
+            </div>
+            <h3 class="scheme-title"></h3>
+            <p class="scheme-desc"></p>
+            <div class="scheme-details">
+                <div class="detail-item">
+                    <i class="ph ph-check-circle"></i>
+                    <div>
+                        <strong>Eligibility</strong>
+                        <p class="scheme-eligibility"></p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="ph ph-gift"></i>
+                    <div>
+                        <strong>Benefits</strong>
+                        <p class="scheme-benefits"></p>
+                    </div>
+                </div>
+            </div>
+            <button class="btn secondary scheme-apply-btn">Apply Now / விண்ணப்பிக்கவும்</button>
+        </div>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>

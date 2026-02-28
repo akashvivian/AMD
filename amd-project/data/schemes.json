@@ -1,0 +1,42 @@
+[
+  {
+    "id": "agri_001",
+    "name": {
+      "en": "PM Kisan Samman Nidhi",
+      "ta": "பிஎம் கிசான் திட்டம்"
+    },
+    "category": "Agriculture",
+    "description": {
+      "en": "An initiative by the government of India in which all farmers will get up to ₹6,000 per year as minimum income support.",
+      "ta": "இந்திய அரசாங்கத்தின் ஒரு முயற்சி, இதில் அனைத்து விவசாயிகளும் குறைந்தபட்ச வருமான ஆதரவாக ஆண்டுக்கு ₹6,000 பெறுவார்கள்."
+    },
+    "eligibility": {
+      "en": "Small and marginal farmers with cultivable land up to 2 hectares.",
+      "ta": "2 ஹெக்டேர் வரை விவசாய நிலம் உள்ள சிறு மற்றும் குறு விவசாயிகள்."
+    },
+    "benefits": {
+      "en": "₹6,000 per year in three equal installments.",
+      "ta": "ஆண்டுக்கு ₹6,000 மூன்று சம தவணைகளில்."
+    }
+  },
+  {
+    "id": "edu_001",
+    "name": {
+      "en": "Pudhumai Penn Scheme",
+      "ta": "புதுமைப் பெண் திட்டம்"
+    },
+    "category": "Education",
+    "description": {
+      "en": "Financial assistance to girl students from government schools to pursue higher education.",
+      "ta": "அரசுப் பள்ளி மாணவிகள் உயர்கல்வி பயில நிதியுதவி."
+    },
+    "eligibility": {
+      "en": "Girl students who studied classes 6 to 12 in government schools.",
+      "ta": "அரசுப் பள்ளிகளில் 6 முதல் 12 ஆம் வகுப்பு வரை படித்த மாணவிகள்."
+    },
+    "benefits": {
+      "en": "₹1,000 per month deposited into the student's bank account.",
+      "ta": "மாணவியின் வங்கிக் கணக்கில் மாதம் ₹1,000 செலுத்தப்படும்."
+    }
+  }
+]
